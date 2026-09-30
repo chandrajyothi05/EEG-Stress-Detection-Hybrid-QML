@@ -18,6 +18,7 @@ import torch
 import torch.nn as nn
 
 
+
 class FeatureFusion(nn.Module):
     def __init__(self, convmixer_dim: int = 64, efficientnet_dim: int = 1280, shared_dim: int = 128):
         super().__init__()

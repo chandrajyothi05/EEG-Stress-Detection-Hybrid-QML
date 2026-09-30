@@ -1,0 +1,36 @@
+﻿================================================== splits
+data/processed/subject_split.npz
+  train ['Subject01' 'Subject02' 'Subject03' 'Subject04' 'Subject05' 'Subject06'
+ 'Subject07' 'Subject10' 'Subject11' 'Subject15' 'Subject17' 'Subject18'
+ 'Subject19' 'Subject22' 'Subject23' 'Subject24' 'Subject27' 'Subject28'
+ 'Subject29' 'Subject33' 'Subject34']
+  val ['Subject00' 'Subject08' 'Subject09' 'Subject14' 'Subject20' 'Subject25'
+ 'Subject32']
+  test ['Subject12' 'Subject13' 'Subject16' 'Subject21' 'Subject26' 'Subject30'
+ 'Subject31' 'Subject35']
+data/processed/stew_subject_split.npz
+  train ['STEW28' 'STEW41' 'STEW27' 'STEW44' 'STEW25' 'STEW38' 'STEW13' 'STEW20'
+ 'STEW05' 'STEW26' 'STEW09' 'STEW04' 'STEW07' 'STEW40' 'STEW34' 'STEW14'
+ 'STEW18' 'STEW46' 'STEW16' 'STEW10' 'STEW17' 'STEW30' 'STEW33' 'STEW47'
+ 'STEW01' 'STEW32' 'STEW31' 'STEW06']
+  val ['STEW12' 'STEW35' 'STEW02' 'STEW45' 'STEW22' 'STEW03' 'STEW37' 'STEW36'
+ 'STEW24']
+  test ['STEW42' 'STEW11' 'STEW23' 'STEW19' 'STEW48' 'STEW21' 'STEW08' 'STEW43'
+ 'STEW15' 'STEW29' 'STEW39']
+================================================== metadata
+data/processed/eeg_denoised_metadata.npz ['y', 'subject_ids']
+  y: (array([0, 1]), array([6408, 2196])) | unique subject ids: 36
+  first 5 subject_ids: ['Subject00' 'Subject00' 'Subject00' 'Subject00' 'Subject00']
+data/processed/stew_eeg_denoised_metadata.npz ['y', 'subject_ids']
+  y: (array([0, 1]), array([7152, 7152])) | unique subject ids: 48
+  first 5 subject_ids: ['STEW01' 'STEW01' 'STEW01' 'STEW01' 'STEW01']
+================================================== shapes
+data/processed/eeg_denoised.npy (8604, 19, 1000)
+data/processed/stew_eeg_denoised.npy (14304, 14, 256)
+================================================== alignment
+train subjects_seq (964,) (964,) identical: True
+train labels_seq (964,) (964,) identical: True
+val subjects_seq (322,) (322,) identical: True
+val labels_seq (322,) (322,) identical: True
+test subjects_seq (347,) (347,) identical: True
+test labels_seq (347,) (347,) identical: True

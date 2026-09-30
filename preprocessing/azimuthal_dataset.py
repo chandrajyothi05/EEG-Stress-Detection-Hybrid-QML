@@ -15,8 +15,7 @@ import torchvision.transforms as T
 
 IMAGES_PATH = Path("data/processed/azimuthal_images.npy")
 META_PATH = Path("data/processed/eeg_denoised_metadata.npz")
-SPLIT_PATH = Path("data/processed/subject_split.npz")
-
+SPLIT_PATH = Path("data/processed/subject_split.npz")+
 # ImageNet normalization stats -- required for pretrained EfficientNet-B0
 IMAGENET_MEAN = [0.485, 0.456, 0.406]
 IMAGENET_STD = [0.229, 0.224, 0.225]

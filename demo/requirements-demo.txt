@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+sqlalchemy
+plotly
+python-multipart
+httpx
+pytest
+pydantic
+pennylane

@@ -1,0 +1,44 @@
+{
+  "dataset": "STEW",
+  "pipeline": "Bi-LSTM + VQC",
+  "artifacts": [
+    {
+      "name": "convmixer_stew_best.pt",
+      "source_path": "C:\\Users\\chand\\OneDrive\\Desktop\\EEG-Stress-Detection-Hybrid-QML\\convmixer_stew_best.pt",
+      "release_path": "convmixer_stew_best.pt",
+      "sha256": "110FCA5866CA4FF9086E9DFFEC2B73C252CDB009BF6326743F0885A25AD30618",
+      "eval_manifest_status": "not_listed"
+    },
+    {
+      "name": "efficientnet_stew_partial_unfreeze_best.pt",
+      "source_path": "C:\\Users\\chand\\OneDrive\\Desktop\\EEG-Stress-Detection-Hybrid-QML\\efficientnet_stew_partial_unfreeze_best.pt",
+      "release_path": "efficientnet_stew_partial_unfreeze_best.pt",
+      "sha256": "D6DF434B09943EEC11765DFF22D02476EE39C97EA31EBC4D8346D7B4D912C3F5",
+      "eval_manifest_status": "not_listed"
+    },
+    {
+      "name": "bilstm_attention_stew_best.pt",
+      "source_path": "C:\\Users\\chand\\OneDrive\\Desktop\\EEG-Stress-Detection-Hybrid-QML\\bilstm_attention_stew_best.pt",
+      "release_path": "bilstm_attention_stew_best.pt",
+      "sha256": "E8B4DFBCAF8CABDB76EA129CC5A6CDB68222651157BF18EDE8FBB2ED95960B05",
+      "eval_manifest_status": "not_listed"
+    },
+    {
+      "name": "quantum_head_stew_best.pt",
+      "source_path": "C:\\Users\\chand\\OneDrive\\Desktop\\EEG-Stress-Detection-Hybrid-QML\\quantum_head_stew_best.pt",
+      "release_path": "quantum_head_stew_best.pt",
+      "sha256": "F367378D596BEDE79C92EF09691774D35AE87D5595A417C4A40808114BBE85A9",
+      "eval_manifest_status": "matches_prefix_f367378d596b"
+    },
+    {
+      "name": "stew_faslt_standardize_stats.npz",
+      "source_path": "C:\\Users\\chand\\OneDrive\\Desktop\\EEG-Stress-Detection-Hybrid-QML\\data\\processed\\stew_faslt_standardize_stats.npz",
+      "release_path": "stew_faslt_standardize_stats.npz",
+      "sha256": "0DD13C36DCD8BC84C7BA1E8C2E47A72FE174EA4ED6FF1A1986033A71F3563F0F",
+      "eval_manifest_status": "not_listed"
+    }
+  ],
+  "limitations": [
+    "eval_manifest.txt lists a hash for the VQC head only; it has no entries for the ConvMixer, EfficientNet, Bi-LSTM, or standardization statistics."
+  ]
+}
